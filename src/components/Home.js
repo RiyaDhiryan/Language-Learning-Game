@@ -4,7 +4,7 @@ const Home = ({ onLanguageSelect }) => {
   const languages = [
     { name: 'English', icon: 'fas fa-language', color: 'btn-primary' },
     { name: 'Hindi', icon: 'fas fa-om', color: 'btn-success' },
-    { name: 'French', icon: 'fas fa-eiffel-tower', color: 'btn-warning' },
+    { name: 'French', icon: 'fas fa-coffee', color: 'btn-warning' },
     { name: 'Spanish', icon: 'fas fa-pepper-hot', color: 'btn-danger' }
   ];
 
@@ -15,7 +15,7 @@ const Home = ({ onLanguageSelect }) => {
           <i className="fas fa-language me-3"></i>
           Language Learning Game
         </h1>
-        <p className="lead text-muted">Choose a language to start your learning adventure!</p>
+        <p style={{color:'yellow',fontSize:20}}>Choose a language to start your learning adventure!</p>
       </div>
       <div className="row justify-content-center g-4">
         {languages.map((lang) => (
@@ -23,7 +23,7 @@ const Home = ({ onLanguageSelect }) => {
             <div className="card language-card h-100 border-0 shadow-lg hover-lift">
               <div className="card-body text-center p-4">
                 <div className={`icon-circle ${lang.color} mb-3`}>
-                  <i className={`${lang.icon} fa-3x text-white`}></i>
+                  <i className={`${lang.icon} fa-3x text-dark`}></i>
                 </div>
                 <h5 className="card-title fw-bold">{lang.name}</h5>
                 <button

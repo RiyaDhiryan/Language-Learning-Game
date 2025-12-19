@@ -10,7 +10,7 @@ const LevelSelect = ({ onLevelSelect }) => {
         {levels.map((level) => (
           <div key={level} className="col-md-4 mb-3">
             <button
-              className="btn btn-success btn-lg w-100"
+              className="btn btn-secondary text-white btn-lg w-100"
               onClick={() => onLevelSelect(level)}
             >
               {level}
